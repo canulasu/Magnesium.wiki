@@ -1,0 +1,6 @@
+## Welcome to the Magnesium wiki!
+
+This wiki is the official documentation for the Magnesium language. The wiki covers topics such as functions, keywords, structures and many more features of the language. The wiki is a great place to learn how to use Magnesium or fork/modify the original source code. This is the official home of the Magnesium language. Feel free to start by searching for the desired page or just browsing the page menu.
+
+### What is Magnesium?
+Magnesium is a modern interpreted high level language designed for simplicity and speed. It differs from other languages mainly because of the lack of a traditional abstract syntax or virtual machine. Magnesium is written and maintained in Nim, and can either be run directly by the Magnesium interpreter or be compiled into native machine code using the official MagPack packaging tool also maintained in this repository. The language combines syntax ideas from many other general purpose programming languages such as Python, Bash, Java, and C.
